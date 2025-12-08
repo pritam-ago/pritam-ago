@@ -1,5 +1,5 @@
 # About Me: 
-Hey there! I'm **Vikas Pritam**, a passionate **backend developer** with a strong interest in **quantum and neuromorphic computing**.  
+Hey there! I'm **Vikas Pritam**, a passionate **full stack developer** with a strong interest in **server-side development**.  
 I'm currently a **second-year CS student**, building cool projects while constantly learning and experimenting with new technologies.  
 
 ### 📊 GitHub Stats:
