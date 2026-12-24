@@ -1,7 +1,10 @@
-# About Me: 
-Hey there! I'm **Vikas Pritam**, a passionate **full stack developer** with a strong interest in **server-side development**.  
-I'm currently a **second-year CS student**, building cool projects while constantly learning and experimenting with new technologies.  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="terminal-dark.svg">
+  <img src="terminal-light.svg" width="700" alt="A terminal opens the manual page for Vikas Pritam S. Third-year CS student in Chennai, about seven years of writing code, mostly behind the interface. Currently learning Go by writing a Redis server, with Raft next. Bugs: can't leave a black box closed.">
+</picture>
 
-### 📊 GitHub Stats:
+**SEE ALSO**
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pritam-ago&theme=radical)](https://github-readme-streak-stats.herokuapp.com/?user=pritam-ago&theme=radical)
+- **Talk to me about** Go, Postgres, self-hosting or security.
+- **Some things I've made:** [unbotch](https://github.com/pritam-ago/unbotch), [drift](https://github.com/pritam-ago/driftjs), [purrl](https://github.com/pritam-ago/purrl). The rest is on [my site](https://vikaspritam.vercel.app).
+- **Find me** on [LinkedIn](https://www.linkedin.com/in/vikas-pritam/) or by [email](mailto:pritamsocrates@gmail.com).
