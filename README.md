@@ -6,5 +6,5 @@
 **SEE ALSO**
 
 - **Talk to me about** Go, Postgres, self-hosting or security.
-- **Some things I've made:** [unbotch](https://github.com/pritam-ago/unbotch), which finds out why your project won't run and fixes the setup; [drift](https://github.com/pritam-ago/driftjs), [purrl](https://github.com/pritam-ago/purrl). The rest is on [my site](https://vikaspritam.vercel.app).
+- **Some things I've made:** [unbotch](https://github.com/pritam-ago/unbotch), which finds out why your project won't run and fixes the setup; [drift](https://github.com/pritam-ago/driftjs), [purrl](https://github.com/pritam-ago/purrl). The rest is on [my site](https://vikaspritam.dev).
 - **Find me** on [LinkedIn](https://www.linkedin.com/in/vikas-pritam/) or by [email](mailto:pritamsocrates@gmail.com).
