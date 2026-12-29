@@ -39,5 +39,3 @@ A Redis-compatible server in Go, from the socket up. `PING` works. Everything el
 [vikaspritam.dev](https://www.vikaspritam.dev) · [X](https://x.com/coldpacket) · [DEV.to](https://dev.to/coldpacket) · [LinkedIn](https://www.linkedin.com/in/vikas-pritam/) · [email](mailto:pritamsocrates@gmail.com)
 
 Latest post: [I got tired of setup errors, so I built a tool that fixes them without AI](https://dev.to/coldpacket/i-got-tired-of-setup-errors-so-i-built-a-tool-that-fixes-them-without-ai-54jk)
-
-I'm looking for a backend or infrastructure internship for summer 2027. Send a `SYN`.
