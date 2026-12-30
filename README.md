@@ -11,7 +11,7 @@ Third-year CS student in Chennai. I build backend services and developer tools, 
 
 ### Payload
 
-- **[unbotch](https://pritam-ago.github.io/unbotch/)** runs the project you just cloned. When it falls over, unbotch looks for the cause on your machine, offers a fix and runs it again. Plain rules, no LLM. Go. ([source](https://github.com/pritam-ago/unbotch))
+- **[unbotch](https://unbotch.dev/)** runs the project you just cloned. When it falls over, unbotch looks for the cause on your machine, offers a fix and runs it again. Plain rules, no LLM. Go. ([source](https://github.com/pritam-ago/unbotch))
 - **[drift](https://github.com/pritam-ago/driftjs)** is an undo button for your dev Postgres. Snapshot it, see which rows changed, put them back. TypeScript.
 - **[Touchy Bandit](https://touchybandit.xyz)** lets you talk to a stranger, one on one. Go and WebSockets on a VM I look after myself.
 - **[purrl](https://github.com/pritam-ago/purrl)** finds the file you describe but can't name, using local models. Rust.
